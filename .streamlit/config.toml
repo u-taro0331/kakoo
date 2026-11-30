@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#1f4fa3"
+backgroundColor = "#f7eed8"
+secondaryBackgroundColor = "#efe0bd"
+textColor = "#3a2a18"
+
+[server]
+port = 8502
+address = "localhost"
+headless = true
+
+[browser]
+gatherUsageStats = false
