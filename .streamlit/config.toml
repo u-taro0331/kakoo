@@ -6,8 +6,7 @@ secondaryBackgroundColor = "#efe0bd"
 textColor = "#3a2a18"
 
 [server]
-port = 8502
-address = "localhost"
+
 headless = true
 
 [browser]
